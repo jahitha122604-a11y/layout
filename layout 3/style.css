@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Playwrite+NO:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: black;
+   height: 5rem;
+}
+.container-fluid a{
+    color: white;
+}
+.container-fluid a:hover{
+    color: white
+}
+.nav-item a:hover{
+    background: rgb(104, 103, 103);
+}
+.container-main{
+   background-image: linear-gradient(to top, rgb(53, 53, 53), rgb(30, 30, 28));
+    width: 100%;
+    height: 500px;
+}
+.aling{
+text-align: center;
+padding: 5rem 0;
+gap: 25px;
+}
+.color{
+color: white;
+font-family: "Montserrat", sans-serif;
+font-optical-sizing:auto;
+font-weight: 900;
+font-style: normal;
+}
+.colors{
+    color: white;
+}
+.design{
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    color: rgb(21, 192, 143);
+    width: 10%;
+}
+.design:hover{
+   background-color: aquamarine;
+}
+.container-welcome{
+    background-color: rgb(36, 33, 33);
+     width: 100%;
+    height: 500px;
+}
+.welcome-aling{
+    text-align: center;
+    color: white;
+}
+.wel{
+    text-decoration: underline rgb(14, 174, 172);
+    font-weight: bold;
+}
+.container-feature{
+    background-color:black;
+     width: 100%;
+    height: 180px;
+    display: flex;
+   justify-content: center;
+   gap: 30px;
+   color: white;
+   padding: 5rem 0;
+   
+}
+.sep{
+background-color: black
+}
+.des{
+    color: white;
+}
+.desi{
+    font-weight: bolder;
+    color: white;
+}
+.out{
+   background-color:black;
+    text-align: center;
+    gap: 10px;
+}
+.img-col{
+    background-color: black;
+}
+.img-ali{
+   padding: 20px;
+   background-color: black;
+}
+.work{
+    background: black;
+}
+.img-rad{
+    border-radius: 70%;
+    padding: 20px;
+}
+.alex{
+    color: white;
+    font-weight: bolder;
+}
+.work-col{
+    background-color: black;
+}
+
+.bod li {
+border-radius: 10px;
+list-style: none;
+font-weight: bold;
+line-height: 1rem;
+height: 55px;
+}
+.free{
+    font-weight: bolder;
+    font-size: 2.5rem;
+}
+.now{
+    
+    color: rgb(18, 17, 17);
+    padding: 10px;
+    border-radius: 10px ;
+    border:1px solid rgb(203, 18, 18);
+}
+.now:hover{
+    background-color: aquamarine;
+    border: white;
+}
+.coll{
+    color: white;
+    background-color: rgb(16, 15, 14);
+    height: 500px;
+
+}
+.boxx{
+    border: rgb(65, 65, 65) solid;
+    border-radius: 10px;
+}
+.clients{
+   background-image: linear-gradient(to bottom, rgb(112, 109, 109), rgb(14, 14, 12));
+   height: 500px;
+}
+.arrange{
+    color: white;
+}
+.what{
+   
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+}
+    
+.cli{
+    font-size: 80px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   
+    text-align: center;
+}
+.head{
+    color: black;
+   padding: 1rem 9rem;
+    font-weight: bold;
+}
+.nallu{
+    color: rgb(139, 137, 137);
+    font-size: 20px;
+    text-align: center;
+  
+}
+.smith{
+    color: white;
+    font-weight: bolder;
+    text-align: center;
+}
+.cust{
+     color: rgb(139, 137, 137);
+     font-size: 25px;
+     text-align: center;
+}
+.aug{
+    color: aquamarine;
+    text-align: right;
+}
+.how{
+    color: white;
+    text-align: right;
+    font-weight: bolder;
+}
+.theme{
+    color: rgb(104, 102, 102);
+    text-align: right;
+}
+.augs{
+    color: aquamarine;
+    text-align: left;
+}
+.hows{
+    color: white;
+    text-align: left;
+    font-weight: bolder;
+}
+.themes{
+    color: rgb(104, 102, 102);
+    text-align: left;
+}
+.msg{
+   background-color: white;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    color: rgb(21, 192, 143);
+    width: 30%; 
+}
+.msg:hover{
+    background-color: aquamarine;
+}
+.contact-bg{
+    background-color: black;
+}
+.pho{
+    color: white;
+}
+.bgg{
+    background-color: black;
+    height: 200px;
+    text-align: center;
+}
+.foot{
+    color: rgb(177, 175, 175);
+}
